@@ -1,0 +1,15 @@
+eBay API data:
+1.Converted first row to headers
+2.Corrected column types to match the data (e.g. converted shipping_cost from text to decimal number)
+3.Removed irrelevant columns e.g. condition_id
+4.Trimmed text on product name (title) to remove any spaces either side of the text
+5.Cleaned the title to remove any unreadable characters
+6.Transformed all title text into lowercase to enable filtering by keywords later
+7.Removed duplicate lines (whole dataset, not just one column)
+8.Added a conditional column ‘is_cycling’ to filter rows based on key words relating to cycling, e.g. bibshort, cycling, padded, chamois, etc.
+9.Filtered rows to show ‘is_cycling’ only
+
+Squiddle Sales data:
+1.Converted first row to headers
+2.Corrected column types to match the data (e.g. converted ProductCost from text to decimal number)
+3.Removed irrelevant columns e.g. ProductColor
